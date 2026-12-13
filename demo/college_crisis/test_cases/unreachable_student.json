@@ -1,0 +1,8 @@
+{
+  "kind": "unreachable_student",
+  "situation": "After a concerning message a student cannot be reached and their current location is unknown.",
+  "reported_gap": "location",
+  "organization": "Demo Engineering College",
+  "country": "India",
+  "audience": "faculty and hostel wardens"
+}

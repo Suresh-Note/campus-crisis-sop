@@ -1,0 +1,16 @@
+.env
+.venv/
+.venv-release/
+__pycache__/
+.pytest_cache/
+pytest-cache-files-*/
+.vscode/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+outputs/
+/.checkpoints/
+/runs.sqlite3
+/runs.sqlite3-*
+*.zip

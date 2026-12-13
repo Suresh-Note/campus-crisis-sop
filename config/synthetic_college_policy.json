@@ -1,0 +1,47 @@
+{
+  "source": {
+    "id": "DEC-DRILL",
+    "authority": "Demo Engineering College",
+    "title": "Fictional exercise policy DEC-DRILL-1",
+    "date": "2026-12-14",
+    "jurisdiction": "Demo Engineering College synthetic training only",
+    "url": "config/synthetic_college_policy.json"
+  },
+  "clauses": [
+    {
+      "section": "After-hours handoff",
+      "id": "DEC-DRILL-1",
+      "locator": "Training edition 1, clause 1",
+      "role": "Duty warden",
+      "text": "Use the drill directory's Duty Warden channel. If the duty warden is unavailable, use the Residence Supervisor backup channel. The receiving role repeats the location and next action and records acceptance in the drill log."
+    },
+    {
+      "section": "Unreachable student",
+      "id": "DEC-DRILL-2",
+      "locator": "Training edition 1, clause 2",
+      "role": "Campus duty coordinator",
+      "text": "Send the last known location to the Campus Welfare Team through the private drill channel. The team lead acknowledges the request and reports the outcome to the duty coordinator."
+    },
+    {
+      "section": "Incident record and access",
+      "id": "DEC-DRILL-3",
+      "locator": "Training edition 1, clause 3",
+      "role": "Duty warden",
+      "text": "Use the fictional Incident Form D1. Record the time, action and receiving role. Share through the private incident channel with the duty warden and assigned welfare lead only. Delete the synthetic record when the exercise closes."
+    },
+    {
+      "section": "Follow-up ownership",
+      "id": "DEC-DRILL-4",
+      "locator": "Training edition 1, clause 4",
+      "role": "Assigned welfare lead",
+      "text": "Record acceptance on Incident Form D1 and agree the next contact time and channel with the student. Record the agreed time and report completion to the duty coordinator."
+    },
+    {
+      "section": "Policy register and authorisation",
+      "id": "DEC-DRILL-5",
+      "locator": "Training edition 1, clause 5",
+      "role": "Exercise coordinator",
+      "text": "For this simulation the exercise coordinator authorises training edition DEC-DRILL-1 on 14 December 2026. Review the edition on 14 March 2027. This authorisation applies only to fictional exercises."
+    }
+  ]
+}

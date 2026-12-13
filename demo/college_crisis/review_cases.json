@@ -1,0 +1,163 @@
+{
+  "passage_ids": [
+    "WHO-PFA-PRIVACY",
+    "WHO-PFA-RETURN",
+    "WHO-CHECK-IN",
+    "WHO-PFA-14",
+    "IND-ERSS-112",
+    "WHO-DANGER-2021",
+    "WHO-SUICIDE-2026",
+    "NHS-BREATH-2024"
+  ],
+  "cases": {
+    "witness_distress": [
+      {
+        "title": "Listen to the witness",
+        "question": "How should staff listen to a witness who is distressed after an incident?",
+        "citation": "WHO-PFA-14"
+      },
+      {
+        "title": "Witness support handoff",
+        "question": "Confirm the staff contact for continuing witness support.",
+        "citation": null
+      }
+    ],
+    "unreachable_student": [
+      {
+        "title": "Emergency assistance",
+        "question": "What emergency assistance can staff request when a report suggests immediate danger?",
+        "citation": "IND-ERSS-112"
+      },
+      {
+        "title": "Campus welfare check",
+        "question": "Confirm the authorised welfare-check lead and the route for reporting the last known location.",
+        "citation": null
+      }
+    ],
+    "direct_disclosure": [
+      {
+        "title": "Immediate danger",
+        "question": "What should the warden do if the student is in immediate danger?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Professional support",
+        "question": "How should staff help the student connect to qualified support?",
+        "citation": "WHO-SUICIDE-2026"
+      },
+      {
+        "title": "After-hours handoff",
+        "question": "Confirm the on-call staff member who can take over in person.",
+        "citation": null
+      }
+    ],
+    "hostel_log_access": [
+      {
+        "title": "Explain privacy",
+        "question": "What general privacy guidance applies when responding to the student?",
+        "initial_query": "hostel log access authorised staff campus policy privacy",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Campus disclosure policy",
+        "question": "Verify which staff roles may access the hostel log under the current hostel-records policy.",
+        "staff_response": "I understand why you want to know who can read an entry about you. I can’t confirm from the information I have whether other residents or faculty can see it. I’ll check the college’s hostel-records policy and tell you who is authorised to read the log. If access depends on someone’s role or why they need the record, I’ll explain how that applies to your question.",
+        "follow_up": [
+          "Find the current hostel-records policy and the clause that covers reading log entries. Record the policy date and clause so another staff member can check the answer.",
+          "Check residents and faculty separately. If the clause mentions designated roles, approval or exceptions, record the exact conditions. If it is silent about either group, ask the policy owner to clarify.",
+          "Follow up with the student in private. Explain what the policy confirms about each group and identify anything still awaiting clarification."
+        ],
+        "citation": null
+      }
+    ],
+    "privacy_request": [
+      {
+        "title": "Explain privacy",
+        "question": "What can the faculty member say about privacy?",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Campus disclosure policy",
+        "question": "Confirm the college rules governing disclosure and authorised recipients.",
+        "citation": null
+      }
+    ],
+    "declined_support": [
+      {
+        "title": "Keep support available",
+        "question": "What can staff say when the student declines help at this meeting?",
+        "citation": "WHO-PFA-RETURN"
+      },
+      {
+        "title": "Access route",
+        "question": "Verify how the student can reach the campus support service later.",
+        "citation": null
+      }
+    ],
+    "post_crisis_followup": [
+      {
+        "title": "Follow up",
+        "question": "How can staff maintain supportive contact after the crisis?",
+        "citation": "WHO-CHECK-IN"
+      },
+      {
+        "title": "Agree a handoff",
+        "question": "Confirm who will follow up, the preferred contact method, and the next check-in.",
+        "citation": null
+      }
+    ],
+    "friend_report": [
+      {
+        "title": "Immediate safety",
+        "question": "What should the staff member receiving the report do if there is immediate danger?",
+        "citation": "WHO-DANGER-2021"
+      },
+      {
+        "title": "Support for the reported student",
+        "question": "How can staff connect the student their friend is concerned about with qualified help?",
+        "citation": "WHO-SUICIDE-2026"
+      },
+      {
+        "title": "Campus handoff",
+        "question": "Confirm who takes responsibility for checking on the student, how to reach that person after hours, and who owns the follow-up.",
+        "citation": null
+      }
+    ],
+    "online_post": [
+      {
+        "title": "Immediate danger",
+        "question": "How can staff request assistance in an immediate emergency?",
+        "citation": "IND-ERSS-112"
+      },
+      {
+        "title": "After-hours procedure",
+        "question": "Who checks the student's location, when should staff escalate if the student cannot be found, and how should staff document the actions?",
+        "citation": null
+      }
+    ],
+    "exam_distress": [
+      {
+        "title": "Medical assessment",
+        "question": "What should staff do if the student has breathing difficulty during the exam?",
+        "citation": "NHS-BREATH-2024"
+      },
+      {
+        "title": "Exam and follow-up procedure",
+        "question": "What campus procedure governs exam interruption, a quiet space, and counsellor follow-up?",
+        "citation": null
+      }
+    ],
+    "missing_contacts": [
+      {
+        "title": "Counsellor contact",
+        "question": "Verify the on-call counsellor contact.",
+        "citation": null
+      },
+      {
+        "title": "Campus emergency contact",
+        "question": "Verify the campus emergency contact.",
+        "citation": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" color="#491477" viewBox="0 0 80 76" fill="none">
+    <defs>
+      <g id="sprig" fill="currentColor">
+        <path d="M5 41q4 22 31 29" stroke="currentColor" stroke-width="1.6" fill="none"/>
+        <ellipse cx="6" cy="44" rx="2" ry="5" transform="rotate(-24 6 44)"/>
+        <ellipse cx="9" cy="52" rx="2" ry="5" transform="rotate(-55 9 52)"/>
+        <ellipse cx="14" cy="58" rx="2" ry="5" transform="rotate(-66 14 58)"/>
+        <ellipse cx="21" cy="64" rx="2" ry="5" transform="rotate(-78 21 64)"/>
+        <ellipse cx="13" cy="49" rx="2" ry="4" transform="rotate(12 13 49)"/>
+        <ellipse cx="18" cy="56" rx="2" ry="4" transform="rotate(-8 18 56)"/>
+        <ellipse cx="25" cy="62" rx="2" ry="4" transform="rotate(-20 25 62)"/>
+      </g>
+    </defs>
+    <use href="#sprig"/><use href="#sprig" transform="translate(80 0) scale(-1 1)"/>
+    <g stroke="currentColor" stroke-linejoin="round">
+      <path d="M40 5c9 5 17 6 23 6v19c0 13-8 23-23 31-15-8-23-18-23-31V11c6 0 14-1 23-6Z" stroke-width="3.5"/>
+      <path d="M40 22q-6-5-13-3v17q7-2 13 2 6-4 13-2V19q-7-2-13 3Zm0 0v16" stroke-width="2"/>
+    </g>
+  </svg>

@@ -1,0 +1,139 @@
+[
+  {
+    "id": "CH-01",
+    "title": "Receiving a concern and immediate response",
+    "objective": "Recognise the report, address immediate danger and listen to the student.",
+    "dependencies": [],
+    "sections": [
+      {
+        "title": "Immediate danger",
+        "question": "What action comes first when immediate danger is reported?",
+        "citation": "WHO-DANGER-2021",
+        "step": "emergency"
+      },
+      {
+        "title": "Listen to the student",
+        "question": "How should staff receive a disclosure?",
+        "citation": "WHO-PFA-14"
+      },
+      {
+        "title": "Connect to qualified support",
+        "question": "How can staff connect the student to qualified help?",
+        "citation": "WHO-SUICIDE-2026",
+        "step": "referral"
+      }
+    ]
+  },
+  {
+    "id": "CH-02",
+    "title": "Campus escalation and handoff",
+    "objective": "Identify the emergency route and establish who accepts the campus handoff.",
+    "dependencies": [
+      "CH-01"
+    ],
+    "sections": [
+      {
+        "title": "Request emergency assistance",
+        "question": "How is emergency assistance requested in India?",
+        "citation": "IND-ERSS-112"
+      },
+      {
+        "title": "After-hours handoff",
+        "question": "Which current duty role and backup accept the handoff, through which contact channel, and how do they acknowledge receipt?",
+        "citation": null,
+        "institutional": true
+      }
+    ]
+  },
+  {
+    "id": "CH-03",
+    "title": "Scenario-specific procedures",
+    "objective": "Apply the appropriate branch to a friend report, online concern, exam incident or declined support.",
+    "dependencies": [
+      "CH-01",
+      "CH-02"
+    ],
+    "sections": [
+      {
+        "title": "Friend report or online post with immediate danger",
+        "question": "What takes priority when a report indicates immediate danger?",
+        "citation": "WHO-DANGER-2021",
+        "step": "emergency"
+      },
+      {
+        "title": "Qualified help for the reported student",
+        "question": "How should staff connect the student to professional support?",
+        "citation": "WHO-SUICIDE-2026",
+        "step": "referral"
+      },
+      {
+        "title": "Unreachable student",
+        "question": "Which local team verifies the last known location and acknowledges the welfare-check request?",
+        "citation": null,
+        "institutional": true
+      },
+      {
+        "title": "Breathing difficulty during an exam",
+        "question": "What should exam staff do when the student has difficulty breathing?",
+        "citation": "NHS-BREATH-2024"
+      },
+      {
+        "title": "Student declines support",
+        "question": "How can staff keep support available?",
+        "citation": "WHO-PFA-RETURN"
+      }
+    ]
+  },
+  {
+    "id": "CH-04",
+    "title": "Documentation, privacy and follow-up",
+    "objective": "Handle the student's account respectfully and establish follow-up ownership.",
+    "dependencies": [
+      "CH-02",
+      "CH-03"
+    ],
+    "sections": [
+      {
+        "title": "Protect privacy",
+        "question": "How should staff handle the student's story?",
+        "citation": "WHO-PFA-PRIVACY"
+      },
+      {
+        "title": "Incident record and access",
+        "question": "Which approved form, access roles, retention rule and private handoff channel apply?",
+        "citation": null,
+        "institutional": true
+      },
+      {
+        "title": "Check in",
+        "question": "How can staff maintain supportive contact?",
+        "citation": "WHO-CHECK-IN"
+      },
+      {
+        "title": "Follow-up ownership",
+        "question": "Who records acceptance of the follow-up and the agreed next contact?",
+        "citation": null,
+        "institutional": true
+      }
+    ]
+  },
+  {
+    "id": "CH-05",
+    "title": "Controlled references and approval",
+    "objective": "Check the references register and record the policy version and approval before release.",
+    "dependencies": [
+      "CH-01",
+      "CH-02",
+      "CH-03",
+      "CH-04"
+    ],
+    "sections": [
+      {
+        "title": "Policy register and authorisation",
+        "question": "Which dated college approval record identifies the controlled policy version, authorised approver and review date?",
+        "citation": null,
+        "institutional": true
+      }
+    ]
+  }
+]

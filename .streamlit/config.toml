@@ -1,0 +1,38 @@
+[server]
+address = "127.0.0.1"
+headless = true
+
+[browser]
+gatherUsageStats = false
+
+[client]
+showErrorDetails = "none"
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#60368A"
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F6F3F9"
+textColor = "#201139"
+borderColor = "#D7D0DF"
+linkColor = "#491477"
+showWidgetBorder = true
+font = "sans-serif"
+baseFontSize = 18
+baseRadius = "medium"
+buttonRadius = "medium"
+headingFontWeights = [750, 680, 650, 650, 600, 600]
+metricValueFontWeight = 700
+paddingTop = "1.75rem"
+
+[theme.sidebar]
+backgroundColor = "#152E28"
+secondaryBackgroundColor = "#213F36"
+textColor = "#F2FAF5"
+borderColor = "#57796F"
+primaryColor = "#1D8069"
+linkColor = "#A1F0D7"
+codeBackgroundColor = "#233F37"
+codeTextColor = "#F2FAF5"
+paddingTop = "1.5rem"

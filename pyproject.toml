@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mental-wellness-sop"
+version = "0.3.0"
+description = "Generate and evaluate source-grounded SOP chapters for mental health handoffs"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["groq==1.7.0", "python-dotenv==1.2.4", "pydantic==2.14.4"]
+
+[project.optional-dependencies]
+test = ["pytest==9.2.0"]
+web = ["streamlit==1.68.0; python_version >= '3.11'"]
+
+[project.scripts]
+sop-pipeline = "sop_pipeline.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["sop_pipeline*"]
+
+[tool.setuptools.data-files]
+"share/mental-wellness-sop/evaluation" = ["evaluation/cases.json"]
+"share/mental-wellness-sop/config" = ["config/*.json"]
+"share/mental-wellness-sop/data" = ["data/scenarios.json"]
+"share/mental-wellness-sop/data/sources" = ["data/sources/catalog.json", "data/sources/passages.jsonl"]
+"share/mental-wellness-sop/demo" = ["demo/handoff_cases.json", "demo/mock_responses.json"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
